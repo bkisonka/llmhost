@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "engine": "sd-server",
+  "release": "cd5594e",
+  "note": "Доустановка image-движка (sd-server): манифест — единственный источник url и sha256, хост зафиксирован префиксом официального релиза. Ассет собирается из исходников stable-diffusion.cpp (CUDA 12.8, arch 86 + PTX): бинарник, набор рецептов движка, лицензия апстрима, пин в VERSION. До первой публикации сборок нет — установка честно отказывает.",
+  "builds": [
+    {
+      "id": "cuda12",
+      "files": [
+        {"url": "https://github.com/bkisonka/llmhost/releases/download/v0.7.0-beta2/sd-server-cd5594e-linux-x64.tar.gz", "sha256": "d9bcd444f629470bc0349fb75da953ce47b04bf996eab3909f5c8c45d30f4e65", "size": 93991075}
+      ]
+    }
+  ]
+}
