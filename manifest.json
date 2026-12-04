@@ -1,0 +1,48 @@
+{
+  "builds": [
+    {
+      "files": [
+        {
+          "sha256": "515f81dbd6ab171bb9b48fe6d7b00d6e18298514be3d28d826bfc62c5083e261",
+          "size": 36502505,
+          "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12974/llama-b12974-bin-ubuntu-vulkan-x64.tar.gz"
+        }
+      ],
+      "id": "vulkan"
+    },
+    {
+      "files": [
+        {
+          "sha256": "5e2bba2bc562d7585f58f2fc1fee0a97c0fe484d23b776639b9a5e95b0147414",
+          "size": 229761719,
+          "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12974/llama-b12974-bin-ubuntu-cuda-12.8-x64.tar.gz"
+        },
+        {
+          "sha256": "3790e49b57522039651dde27bf9ec65606d381fb67519c74318b41cca2eaba0f",
+          "size": 594373751,
+          "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12974/cudart-llama-b12974-bin-ubuntu-cuda-12.8-x64.tar.gz"
+        }
+      ],
+      "id": "cuda12"
+    },
+    {
+      "files": [
+        {
+          "sha256": "2084a604ecc74c5b54b708c612bf028bad39ede1d75af3fc44915e7fc58eece8",
+          "size": 233673790,
+          "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12974/llama-b12974-bin-ubuntu-cuda-13.5-x64.tar.gz"
+        },
+        {
+          "sha256": "8c1b2568d43e8526a24d9ec40ecb737053c53c63dd19321fe79e374b118d4fa4",
+          "size": 444078934,
+          "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12974/cudart-llama-b12974-bin-ubuntu-cuda-13.5-x64.tar.gz"
+        }
+      ],
+      "id": "cuda13"
+    }
+  ],
+  "engine": "llama.cpp",
+  "note": "Готовые сборки llama-server из официальных релизов llama.cpp (Linux); контрольные суммы SHA256 взяты из GitHub API. Сборка cuda12 собрана под CUDA 12.8: в её набор архитектур входит родной машинный код SASS для Blackwell (sm_120a — RTX PRO 4000), а драйвер 580 (соответствует CUDA 13.0) запускает исполняемые файлы, собранные под 12.8; сборка cuda13 собрана под CUDA 13.5 и может требовать более новый драйвер, чем сборка cuda12. Сборка cuda12 проверена установкой; сборки vulkan и cuda13 установкой не проверялись. Манифест в репозитории — исходный шаблон: он копируется в каталог сборки, только если manifest.json рядом с исполняемым файлом ещё не существует. Закреплённую версию движка меняет команда lhctl engine update; расхождение между закреплённой версией и фактически установленной видно в /v0/engine (поля installed_release и mismatch).",
+  "release": "b12974",
+  "schema": 1
+}
