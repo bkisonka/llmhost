@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "engine": "anorthite",
+  "release": "0.12.0-anorthite",
+  "note": "Движок anorthite — глубокий форк basalt, превосходящий его в поддержке старых карт: Ampere (sm_86) и новее, включая Ada (sm_89), работают как основная или вторая карта; для более старых поколений следует использовать движок llama.cpp. Устанавливается по требованию командой lhctl engine install anorthite. Манифест — единственный источник адреса готового архива и его контрольной суммы SHA256; адрес всегда начинается с адресов релизов репозитория anorthite на GitHub. Собран из исходников проекта basalt 0.12.0 (MIT) с портом старых карт и правками планировщика; исходники и релизы — репозиторий anorthite, состав и пины — vendor/basalt-patches в репозитории llmhost. Для работы нужен cuBLAS из CUDA 13: пакет cuBLAS или путь к нему в настройке anorthite-cublas.",
+  "builds": [
+    {
+      "id": "linux-x64",
+      "files": [
+        {"url": "https://github.com/bkisonka/anorthite/releases/download/v0.12.0-anorthite.1/anorthite-v0.12.0-linux-x64.tar.gz", "sha256": "e6a3569000deab665b292152e1db4a3fc96af68e07c5d462e6c27420ccc2f0c6", "size": 216709634}
+      ]
+    }
+  ]
+}

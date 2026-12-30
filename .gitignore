@@ -1,0 +1,17 @@
+build/
+.vs/
+.vscode/
+*.user
+dist/
+build-linux/
+build-linux-pkg/
+build-asan/
+build-tsan/
+build-win-x/
+._*
+.DS_Store
+__pycache__/
+
+# ключи подписи релизов — вне репозитория
+llmhost.pub
+llmhost.key
